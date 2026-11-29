@@ -1,3 +1,7 @@
+## Touch text editing
+
+Tap editable text, then choose **Edit text** in the properties toolbar. Direct edit accepts a single tap, and a quick double tap still opens text for editing. Tapping a fillable text field focuses its input. The workspace adjusts to keep the editor and Apply reachable when the software keyboard opens on phones and touch tablets.
+
 ## Phone button layout
 
 Home actions line up in two columns. The Tools sheet shows icons above readable category labels and wraps longer labels at word boundaries.
