@@ -1,3 +1,9 @@
+## PDFCreator 3.0.13
+
+- Tablet editing keeps the text controls reachable above the software keyboard. In **Page organiser → Select pages**, tap several thumbnails, then use the buttons to rotate, reorder, copy or move them.
+- **Clean up scans** previews and applies deskew, dark border cropping and rotation to selected image-only pages. Pages with searchable text or interactive content are skipped. Cleanup rebuilds edited pages as JPEG images. Use Undo to restore the original scan and run OCR afterward to add searchable text.
+- **Save PDF → Export review** checks for unapplied redactions, signature changes and image-only pages. Actions take you to redaction, signature verification or OCR. Downloading with pending redactions requires choosing the explicitly labelled download action.
+
 ## Touch text editing
 
 Tap editable text, then choose **Edit text** in the properties toolbar. Direct edit accepts a single tap, and a quick double tap still opens text for editing. Tapping a fillable text field focuses its input. The workspace adjusts to keep the editor and Apply reachable when the software keyboard opens on phones and touch tablets.
