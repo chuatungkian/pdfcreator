@@ -1,3 +1,7 @@
+## PDFCreator 3.0.14
+
+Tap a fillable text field and type directly inside it. Multiline fields scroll within their original bounds. Use Apply in the toolbar to save the value to the interactive PDF field. Formatting and previous/next field controls stay in the toolbar. The view brings the field into reach when the on-screen keyboard opens.
+
 ## PDFCreator 3.0.13
 
 - Tablet editing keeps the text controls reachable above the software keyboard. In **Page organiser → Select pages**, tap several thumbnails, then use the buttons to rotate, reorder, copy or move them.

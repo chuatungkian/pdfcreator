@@ -16,7 +16,7 @@ attachments-test.mjs: 35 real-engine assertions for standard native FileAttachme
 
 PDFCreator FEATURE AUDIT
 1 November 2026 · Asia/Singapore
-Standalone HTML SHA256: a3710188b3437ef4ac4f1bb585dddb6798389d0044c5ef021402b85063cebcef
+Standalone HTML SHA256: bb6733914df1787fc088b73ebcec56c2c4f89a5dc5b22d7c3d41ab5826760de0
 
 RESULT
 Form controls can be selected/deleted with individual/group options and Undo (23 native + 28 UI checks). Visual signatures have colour, stroke thickness and typed boldness with live preview; the exact requested privacy statement is in About (28 UI/pixel checks).
